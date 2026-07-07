@@ -1,0 +1,18 @@
+# Build outputs
+app/build/
+server/target/
+.gradle/
+local.properties
+*.apk
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Rust
+server/Cargo.lock
